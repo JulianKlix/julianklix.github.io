@@ -21,7 +21,7 @@ permalink: /
 
 <div class="callout callout-warning" markdown="0">
 <div class="callout-title"><i class="fa-solid fa-screwdriver-wrench callout-icon"></i> Site under Construction</div>
-<p>This site is currently under construction. Functionality might be limited and will gradually be added. Files may partially missing.</p>
+<p>This site is currently under construction. Functionality might be limited and will gradually be added. Files may partially be missing.</p>
 </div>
 
 I am a PhD candidate in Economics at the University of Mannheim, Department of Economics. I hold a Master's degree in Economics from Barcelona School of Economics and a Master of Reserach from Universitat Pompeu Fabra.<br>
